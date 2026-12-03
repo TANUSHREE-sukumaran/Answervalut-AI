@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+PyMuPDF
+chromadb
+numpy
+pandas
+python-dotenv
+
+langchain-text-splitters
+sentence-transformers
+rank-bm25
+groq
+langgraph
+langchain-core
